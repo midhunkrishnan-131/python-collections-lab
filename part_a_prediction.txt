@@ -1,0 +1,19 @@
+PART A — Predict and Verify
+
+Code:
+a = [[1,2],[3,4]]
+b = a
+c = a[:]
+import copy; d = copy.deepcopy(a)
+a[0][0] = 99
+print(b[0][0], c[0][0], d[0][0])
+
+Prediction:
+99 99 1
+
+Actual result:
+99 99 1
+
+Explanation of c:
+c = a[:] creates a new outer list, but it performs only a shallow copy, so the inner lists are still shared between a and c.
+Therefore, changing a[0][0] also changes c[0][0], while deepcopy creates independent inner lists.

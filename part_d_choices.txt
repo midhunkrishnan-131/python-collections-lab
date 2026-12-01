@@ -1,0 +1,9 @@
+PART D — When to choose each collection
+
+List: Choose a list when I need an ordered, changeable collection that can contain duplicates, such as a list of students waiting for a class.
+
+Tuple: Choose a tuple when I need a fixed, ordered group of values that should not be changed, such as an (x, y) coordinate.
+
+Set: Choose a set when I need unique values and fast membership testing, such as checking whether a username already exists.
+
+Dict: Choose a dictionary when I need to associate unique keys with values for fast lookup, such as storing a phone number as a key and a contact name as its value.

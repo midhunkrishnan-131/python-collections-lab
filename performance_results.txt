@@ -1,0 +1,24 @@
+PART C — Performance
+
+Data:
+- List contains 100,000 numbers: list(range(100_000))
+- Set contains the same 100,000 numbers: set(range(100_000))
+
+Measurement method:
+time.perf_counter() was used for high-resolution elapsed-time measurement.
+The membership test was run 10 times and the minimum measured time is reported.
+
+List:
+99999 in my_list
+Measured time: 0.000564031 seconds (564.031 microseconds)
+
+Set:
+99999 in my_set
+Measured time: 0.000000922 seconds (0.922 microseconds)
+
+Explanation:
+List membership is O(n) in the average/worst case because Python may need to inspect elements one by one until it finds the value.
+Set membership is O(1) on average because the set uses hashing to locate the value directly, so membership generally does not grow linearly with the number of stored elements.
+
+Note:
+Exact timings depend on the computer, Python version, system load, and whether the code is run from an IDE or terminal.
